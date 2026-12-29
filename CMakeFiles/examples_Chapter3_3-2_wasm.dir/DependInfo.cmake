@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/runner/work/CS2602/CS2602/src/examples/Chapter3/3-2/main.cpp" "CMakeFiles/examples_Chapter3_3-2_wasm.dir/src/examples/Chapter3/3-2/main.cpp.o" "gcc" "CMakeFiles/examples_Chapter3_3-2_wasm.dir/src/examples/Chapter3/3-2/main.cpp.o.d"
+  "/home/runner/work/SJTU-CS2602/SJTU-CS2602/src/examples/Chapter3/3-2/main.cpp" "CMakeFiles/examples_Chapter3_3-2_wasm.dir/src/examples/Chapter3/3-2/main.cpp.o" "gcc" "CMakeFiles/examples_Chapter3_3-2_wasm.dir/src/examples/Chapter3/3-2/main.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

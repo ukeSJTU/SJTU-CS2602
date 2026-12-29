@@ -1,8 +1,8 @@
-# Install script for directory: /home/runner/work/CS2602/CS2602
+# Install script for directory: /home/runner/work/SJTU-CS2602/SJTU-CS2602
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/runner/work/CS2602/CS2602/emsdk/upstream/emscripten/cache/sysroot")
+  set(CMAKE_INSTALL_PREFIX "/home/runner/work/SJTU-CS2602/SJTU-CS2602/emsdk/upstream/emscripten/cache/sysroot")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -40,7 +40,7 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/home/runner/work/CS2602/CS2602/build/install_local_manifest.txt"
+  file(WRITE "/home/runner/work/SJTU-CS2602/SJTU-CS2602/build/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
 if(CMAKE_INSTALL_COMPONENT)
@@ -56,6 +56,6 @@ else()
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/home/runner/work/CS2602/CS2602/build/${CMAKE_INSTALL_MANIFEST}"
+  file(WRITE "/home/runner/work/SJTU-CS2602/SJTU-CS2602/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
